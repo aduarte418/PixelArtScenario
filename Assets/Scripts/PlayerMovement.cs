@@ -25,11 +25,14 @@ public class PlayerMovement : MonoBehaviour
 
     private Animator animator;
 
+    private AudioSource jumpAudioSource;
+
     void Start()
     {
         spriteRenderer = GetComponent<SpriteRenderer>();
         rb = GetComponent<Rigidbody2D>();
         animator = GetComponent<Animator>();
+        jumpAudioSource = GetComponent<AudioSource>();
     }
 
     void Update()
@@ -89,6 +92,8 @@ public class PlayerMovement : MonoBehaviour
             coyoteTimeCounter > 0f)
         {
             rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpForce);
+
+            jumpAudioSource.Play();
 
             coyoteTimeCounter = 0f;
         }
