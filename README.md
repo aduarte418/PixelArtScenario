@@ -1,12 +1,10 @@
 # PixelArt Scenario 2D - Unity  - THUG RUN
 
-Repositorio para la actividad de creación de un escenario **Pixel Art en 2D con Unity**.
+Repositorio para la actividad de creación de un escenario jugable en **Pixel Art en 2D con Unity**.
 
-El repositorio contiene el proyecto de videojuego simple con Unity, llamado **Thug Run**. Puede ejecutarse directamente desde el editor o desde la build.
+El repositorio contiene el proyecto de videojuego simple con Unity, llamado **Thug Run**. Puede ejecutarse directamente desde el editor o desde su respectiva build.
 
 Por defecto, clona el repositorio en la carpeta donde desees guardar el proyecto y ábrelo desde Unity Hub. Así podrás ver el proyecto desde el Editor de Unity.
-
-No obstante, puedes ejecutarlo directamente sin necesidad de abrir Unity mediante su build para Windows. Para ello accede a la carpeta Builds de este repositorio y después a la carpeta Windows. Allí encontrarás el ejecutable "ThugRun.exe" para poder abrir directamente el videojuego.
 
 Por otra parte, en la carpeta "docs", hay un vídeo llamado "ThugRunGameplayDemo.mp4" que muestra el funcionamiento del videojuego y la interactividad de sus menús y audio.
 
@@ -15,7 +13,7 @@ Por otra parte, en la carpeta "docs", hay un vídeo llamado "ThugRunGameplayDemo
 - **Flecha derecha / D:** Moverse a la derecha.
 - **Flecha izquierda / A:** Moverse a la izquierda.
 - **Espacio (Space):** Saltar.
-- **Escape (Esc):** Pausa.
+- **Escape (Esc):** Pausa/Reanudar.
 
 ## Notas a tener en cuenta
 
@@ -24,7 +22,7 @@ Por otra parte, en la carpeta "docs", hay un vídeo llamado "ThugRunGameplayDemo
 
 ## Notas de ejecución
 
-Al ejecutar "ThugRun.exe" desde su build, el juego se abre en modo ventana por defecto. Para una mejor experiencia, se recomienda jugarlo en ventana completa mediante "Alt+Enter".
+Al ejecutar "ThugRun.exe" desde su build, el juego se abre en modo ventana por defecto. Para una mejor experiencia, se recomienda ajustarlo para jugar en ventana completa mediante "Alt+Enter".
 
 El aspecto (*Aspect*) viene configurado por defecto en **Full HD (1920x1080)**, pero puede modificarse según las necesidades.
 
@@ -44,7 +42,6 @@ El personaje debería poder continuar moviéndose con normalidad después de rea
 **Nota:** Repetir este procedimiento cada vez que se produzca este comportamiento.
 
 
-
 ## Tabla de Recursos y  Licencias
 **Lista de los recursos utilizados en este proyecto, incluyendo sus enlaces y sus respectivas licencias**
 
@@ -58,10 +55,9 @@ El personaje debería poder continuar moviéndose con normalidad después de rea
 | Audio (Música de fondo - MainMenu Music) - 8 Bit Retro Game Music | moodmode | https://pixabay.com/music/video-games-8-bit-retro-game-music-233964/ | CC0 BY-NC-ND 4.0 |
 | Efecto de sonido - Salto: Cartoon Jump | Freesound_community (Bastianhallo) | https://pixabay.com/sound-effects/film-special-effects-cartoon-jump-6462/ | CC0 BY-NC-ND 4.0 |
 | Efecto de sonido - Pickup: Retro Arcade Coin Pickup | Vadim_Makes_Sound | https://pixabay.com/sound-effects/film-special-effects-retro-arcade-coin-pickup-622953/ | CC0 BY-NC-ND 4.0 |
-| Efecto de sonido - Sonido Victoria Nivel Completado | Vadim_Makes_Sound | https://pixabay.com/sound-effects/musical-retro-arcade-stage-clear-622946/ | CC0 BY-NC-ND 4.0 |
+| Efecto de sonido - Sonido Victoria Nivel Completado: Retro Arcade Stage Clear | Vadim_Makes_Sound | https://pixabay.com/sound-effects/musical-retro-arcade-stage-clear-622946/ | CC0 BY-NC-ND 4.0 |
 | Objetos coleccionables - Billete Dólar | Havran | https://havran.itch.io/dollar | CC0 BY-NC-ND 4.0 |
 | Cursor - Hand Cursor | pixel_salvaje | https://pixel-salvaje.itch.io/hand-cursors-poiters-ai-style | CC0 BY-NC-ND 4.0 |
-| Efecto de sonido - Sonido Victoria Nivel Completado | Vadim_Makes_Sound | https://pixabay.com/sound-effects/musical-retro-arcade-stage-clear-622946/ | CC0 BY-NC-ND 4.0 |
 | Font - Tipografía Títulos: Thin Sans | enekoatxa| https://enekoatxa.itch.io/thin-sans | CC0 Universal 1.0 Public Domain |
 | Font - Tipografía Botones Menús: Ithaca | GGBotNet| https://ggbot.itch.io/ithaca-font | CC0 Universal 1.0 Public Domain |
 
